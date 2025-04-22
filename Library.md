@@ -54,3 +54,17 @@ com.asterexcrisys.evicache
 ├── EvictionPolicy.java     # Enumeration that contains any and all types of eviction strategies
 └── MetricType.java         # Enumeration that contains any and all types of metrics recorded by CacheRecorder
 ```
+
+---
+
+## 🧰 Technologies Used
+
+| Category        | Tool / Technology              | Notes                                         |
+|-----------------|--------------------------------|-----------------------------------------------|
+| Language        | Java 17                        | Modern LTS version                            |
+| Build Tool      | Maven                          | With annotation processing + JMH support      |
+| Testing         | JUnit 5                        | For unit and integration testing              |
+| Benchmarking    | JMH                            | For precise micro-benchmarking                |
+| Documentation   | Javadoc and GitHub Wikis       | Interface and API documentation               |
+| Caching Design  | Custom `Cache<K, V>` interface | Supports top/bottom access and eviction logic |
+| IDE             | IntelliJ IDEA                  | With annotation processing enabled            |
